@@ -28,8 +28,8 @@ A beginner-friendly Notes App built using **React.js** to practice core React co
 ## 🚀 Getting Started
 
 \`\`\`bash
-git clone https://github.com/your-username/notes-app.git
-cd notes-app
+[git clone 
+](https://github.com/Shahid-fx-Trader/notes-app.git)cd notes-app
 npm install
 npm start
 \`\`\`
